@@ -1,0 +1,10 @@
+# RPG Maker MV playtest data and local saves
+/save/
+*.rpgsave
+/data/Test_*.json
+
+# Local logs and desktop metadata
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
