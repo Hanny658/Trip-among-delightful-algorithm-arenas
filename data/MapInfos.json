@@ -1,0 +1,14 @@
+[
+null,
+{"id":1,"expanded":true,"name":"Outside0","order":1,"parentId":0,"scrollX":1092,"scrollY":594},
+{"id":2,"expanded":true,"name":"UoM","order":2,"parentId":1,"scrollX":832,"scrollY":640},
+{"id":3,"expanded":true,"name":"Town001","order":4,"parentId":0,"scrollX":1078.6666666666667,"scrollY":855.3333333333334},
+{"id":4,"expanded":false,"name":"Prelogue","order":3,"parentId":1,"scrollX":1089.3333333333333,"scrollY":584.6666666666666},
+{"id":5,"expanded":false,"name":"Guild","order":5,"parentId":3,"scrollX":1092,"scrollY":594},
+{"id":6,"expanded":false,"name":"Inn","order":6,"parentId":3,"scrollX":1092,"scrollY":594},
+{"id":7,"expanded":false,"name":"Capital","order":10,"parentId":0,"scrollX":1078.6666666666667,"scrollY":584.6666666666666},
+{"id":8,"expanded":false,"name":"West Forest","order":9,"parentId":0,"scrollX":1092,"scrollY":594},
+{"id":9,"expanded":false,"name":"Market","order":8,"parentId":3,"scrollX":1092,"scrollY":594},
+{"id":10,"expanded":false,"name":"Accessories","order":7,"parentId":3,"scrollX":1092,"scrollY":594},
+{"id":11,"expanded":true,"name":"Endboss-Shaanan Cohley","order":11,"parentId":0,"scrollX":1089.3333333333333,"scrollY":584.6666666666666}
+]
